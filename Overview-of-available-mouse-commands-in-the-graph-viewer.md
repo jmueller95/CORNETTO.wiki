@@ -1,9 +1,9 @@
-## Pan graph
+### Pan graph
 
-## Zoom graph
+### Zoom graph
 
-## Drag node
+### Drag node
 
-## Select node
+### Select node
 
-## Select multiple nodes
+### Select multiple nodes
